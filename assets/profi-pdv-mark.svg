@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">PROFI-PDV mark</title>
+  <desc id="desc">Architectural specification mark for PROFI-PDV.</desc>
+  <rect x="8" y="8" width="80" height="80" fill="#171716"/>
+  <path d="M24 24h48v48H24z" fill="none" stroke="#f4f1eb" stroke-width="4"/>
+  <path d="M24 56h48M38 24v48M58 24v48" fill="none" stroke="#b7832d" stroke-width="3"/>
+  <path d="M24 72 72 24" fill="none" stroke="#f4f1eb" stroke-width="4"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "name": "PROFI-PDV",
+  "short_name": "PROFI-PDV",
+  "description": "Renovatie, montage en afwerking met oog voor detail.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1eb",
+  "theme_color": "#171716",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="54" viewBox="0 0 210 54" role="img" aria-labelledby="title desc">
+  <title id="title">PROFI-PDV</title>
+  <desc id="desc">PROFI-PDV logo with architectural specification mark.</desc>
+  <rect width="210" height="54" fill="none"/>
+  <g transform="translate(2 5)">
+    <rect x="0" y="0" width="44" height="44" fill="#171716"/>
+    <path d="M8 8h28v28H8z" fill="none" stroke="#f4f1eb" stroke-width="2"/>
+    <path d="M8 28h28M16 8v28M28 8v28" fill="none" stroke="#b7832d" stroke-width="1.8"/>
+    <path d="M8 36 36 8" fill="none" stroke="#f4f1eb" stroke-width="2"/>
+  </g>
+  <text x="58" y="34" fill="#171716" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900">PROFI-PDV</text>
+  <path d="M58 43h116" stroke="#b7832d" stroke-width="2"/>
+</svg>
